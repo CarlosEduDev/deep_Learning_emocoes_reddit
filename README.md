@@ -1,1 +1,1 @@
-# Análise Multiclasse de Emoções e Sofrimento Psíquico em Redes Sociais usando Transformers
+# Deep Learning e Transformers na Detecção Multiclasse de Emoções
