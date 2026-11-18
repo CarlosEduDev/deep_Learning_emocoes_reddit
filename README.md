@@ -1,1 +1,1 @@
-# Deep Learning e Transformers na Detecção Multiclasse de Emoções
+# Classificação de Emoções em Redes Sociais com Deep Learning e Modelos de Linguagem
